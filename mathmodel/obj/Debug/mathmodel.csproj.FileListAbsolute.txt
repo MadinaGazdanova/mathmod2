@@ -1,0 +1,10 @@
+C:\Users\madinagazdanova\source\repos\programs\tgbot\mathmodel\mathmodel\obj\Debug\mathmodel.csproj.AssemblyReference.cache
+C:\Users\madinagazdanova\source\repos\programs\tgbot\mathmodel\mathmodel\obj\Debug\MatModel.Form1.resources
+C:\Users\madinagazdanova\source\repos\programs\tgbot\mathmodel\mathmodel\obj\Debug\mathmodel.Properties.Resources.resources
+C:\Users\madinagazdanova\source\repos\programs\tgbot\mathmodel\mathmodel\obj\Debug\mathmodel.csproj.GenerateResource.cache
+C:\Users\madinagazdanova\source\repos\programs\tgbot\mathmodel\mathmodel\obj\Debug\mathmodel.csproj.CoreCompileInputs.cache
+C:\Users\madinagazdanova\source\repos\programs\tgbot\mathmodel\mathmodel\bin\Debug\mathmodel.exe.config
+C:\Users\madinagazdanova\source\repos\programs\tgbot\mathmodel\mathmodel\bin\Debug\mathmodel.exe
+C:\Users\madinagazdanova\source\repos\programs\tgbot\mathmodel\mathmodel\bin\Debug\mathmodel.pdb
+C:\Users\madinagazdanova\source\repos\programs\tgbot\mathmodel\mathmodel\obj\Debug\mathmodel.exe
+C:\Users\madinagazdanova\source\repos\programs\tgbot\mathmodel\mathmodel\obj\Debug\mathmodel.pdb
